@@ -1,2 +1,1 @@
-editing file
-via git cmd prompt
+adding data after 1st commit
